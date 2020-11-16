@@ -1,0 +1,3 @@
+Bad odometers that were manually flagged can be found in this Google sheet: https://docs.google.com/spreadsheets/d/1gvMp1nHmEcKCUpxsTxkx-5m115mLuQIGHhxJCyVoZCM/edit#gid=0.
+
+The `check_blacklist.py` in [ccf_tools](https://github.com/njcuk9999/apero-utils/tree/master/spirou/sandbox/ccf_tools) can be used to remove these odometers when computing RV timeseries. The file is used by the `getrv.py` script, but can also be used separately with custom arguments allowing to use a local file or another Google sheet as the odometer list.
