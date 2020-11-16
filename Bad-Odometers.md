@@ -1,4 +1,4 @@
-Bad odometers that were manually flagged can be found in this Google sheet: https://docs.google.com/spreadsheets/d/13idu6tx-Zvzp-G9cjOSz-y5FH3E4a0T4Sdlw0235CNs/edit#gid=0.
+Bad odometers that were manually flagged can be found in [this Google sheet](https://docs.google.com/spreadsheets/d/13idu6tx-Zvzp-G9cjOSz-y5FH3E4a0T4Sdlw0235CNs/edit#gid=0).
 
 A [separate document](https://docs.google.com/spreadsheets/d/1gvMp1nHmEcKCUpxsTxkx-5m115mLuQIGHhxJCyVoZCM/edit#gid=0) is used to facilitate the interaction of the code with this list.
 
