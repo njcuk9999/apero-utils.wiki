@@ -3,10 +3,10 @@
 This repository contains various utilities related to the `APERO` data reduction software.
 
 ## Contents
-1. General
-2. Data Management
-3. RV Calculation
-4. Instruments
+1. [General](https://github.com/njcuk9999/apero-utils/wiki#general)
+2. [Data Management](https://github.com/njcuk9999/apero-utils/wiki#data-management)
+3. [RV Calculation](https://github.com/njcuk9999/apero-utils/wiki#rv-calculation)
+4. [Instruments](https://github.com/njcuk9999/apero-utils/wiki#instruments)
 
 ### General
 - [Installation](https://github.com/njcuk9999/apero-utils/wiki/Installation)
