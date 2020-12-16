@@ -1,0 +1,1 @@
+To install, simply clone the repository locally. You can also fork the repository before cloning it. In both cases, changes to the main branch can be submitted through a [pull request](https://github.com/njcuk9999/apero-utils/wiki/Contributing:-Adding-Changes-on-a-new-Branch).
