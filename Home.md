@@ -18,5 +18,5 @@ This repository contains various utilities related to the `APERO` data reduction
 ### RV calculation
 - [CCF Tools](https://github.com/njcuk9999/apero-utils/wiki/CCF-Tools)
 ### Instruments
-- [SPIRouhttps://github.com/njcuk9999/apero-utils/tree/master/spirou)
+- [SPIRou]https://github.com/njcuk9999/apero-utils/tree/master/spirou)
 - [NIRPS](https://github.com/njcuk9999/apero-utils/tree/master/nirps)
