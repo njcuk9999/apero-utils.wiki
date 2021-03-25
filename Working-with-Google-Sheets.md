@@ -20,6 +20,6 @@ Instructions to configure the google API with gspread pandas can be found in the
 
 ## Implementation in apero-utils
 Three utilities in `apero-utils` use Google sheets with python:
-  - [Object ID sheet](https://github.com/njcuk9999/apero-utils/tree/master/general/object_id) (see [Wiki page](https://github.com/njcuk9999/apero-utils/wiki/APERO-Object-Identification)
-  - [Bad odometer list](https://github.com/njcuk9999/apero-utils/tree/master/spirou/sandbox/bad_odo_list) (see [Wiki page](https://github.com/njcuk9999/apero-utils/wiki/Bad-Odometers)
+  - [Object ID sheet](https://github.com/njcuk9999/apero-utils/tree/master/general/object_id) (see [Wiki page](https://github.com/njcuk9999/apero-utils/wiki/APERO-Object-Identification))
+  - [Bad odometer list](https://github.com/njcuk9999/apero-utils/tree/master/spirou/sandbox/bad_odo_list) (see [Wiki page](https://github.com/njcuk9999/apero-utils/wiki/Bad-Odometers))
   - [CCF calculation tool](https://github.com/njcuk9999/apero-utils/tree/master/spirou/sandbox/ccf_tools).
