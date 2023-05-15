@@ -2,6 +2,9 @@
 
 This repository contains various utilities related to the `APERO` data reduction software.
 
+UdeM wiki is [here](https://github.com/njcuk9999/apero-drs/wiki/udem)
+
+
 ## Contents
 1. [General](https://github.com/njcuk9999/apero-utils/wiki#general)
 2. [Data Management](https://github.com/njcuk9999/apero-utils/wiki#data-management)
