@@ -14,5 +14,5 @@
 ### RV calculation
 - [CCF Tools](https://github.com/njcuk9999/apero-utils/wiki/CCF-Tools)
 ### Instruments
-- [SPIRou]https://github.com/njcuk9999/apero-utils/tree/master/spirou)
+- [SPIRou](https://github.com/njcuk9999/apero-utils/tree/master/spirou)
 - [NIRPS](https://github.com/njcuk9999/apero-utils/tree/master/nirps)
